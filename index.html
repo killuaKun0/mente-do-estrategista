@@ -12,7 +12,7 @@
 <link rel="icon" type="image/png" href="icons/favicon.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <title>A Mente do Estrategista — Membros</title>
-<meta name="claude:search" content="Área de membros em forma de aplicativo para a coleção A Mente do Estrategista, no estilo de uma plataforma de streaming. No topo fica em destaque o Diário ou o livro que a pessoa está lendo; embaixo, uma fileira arrastável com o Diário e os seis livros e um plano de seis semanas. No celular vira um app com cartão de destaque, barra inferior e painel de detalhes que sobe de baixo, e pode ser instalado na tela inicial. Visual escuro e cinematográfico com cor que muda por livro.">
+<meta name="claude:search" content="Área de membros em forma de aplicativo para a coleção A Mente do Estrategista, no estilo de uma plataforma de streaming. No topo fica em destaque o livro que a pessoa está lendo; embaixo, uma fileira arrastável com os seis livros e um plano de seis semanas. No celular tem cartão de destaque, barra inferior e painel de detalhes que sobe de baixo, e pode ser instalado na tela inicial. Visual escuro e cinematográfico com cor que muda por livro.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -38,12 +38,6 @@ img{max-width:100%;display:block}
 .art{position:absolute;top:0;right:0;z-index:-3;width:min(64%,940px);height:100%;transition:opacity .9s ease,transform 1.2s cubic-bezier(.2,.8,.2,1)}
 .art.out{opacity:0;transform:scale(1.04)}
 .art .poster{width:100%;height:100%;object-fit:cover;object-position:center top;-webkit-mask:linear-gradient(90deg,transparent,#000 40%),linear-gradient(180deg,#000 50%,transparent 94%);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,transparent,#000 40%) intersect,linear-gradient(180deg,#000 50%,transparent 94%)}
-.collage{position:absolute;inset:0;overflow:hidden;-webkit-mask:radial-gradient(75% 70% at 60% 45%,#000 30%,transparent 78%);mask:radial-gradient(75% 70% at 60% 45%,#000 30%,transparent 78%)}
-.collage div{position:absolute;inset:-12% -10%;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;transform:rotate(-8deg);opacity:.42}
-.collage div img{width:100%;height:100%;object-fit:cover;border-radius:10px;filter:grayscale(.3)}
-.collage .hero-book{height:auto;max-height:78%;object-fit:contain;position:absolute;left:50%;top:47%;width:min(42%,330px);transform:translate(-50%,-50%) rotate(-4deg);filter:drop-shadow(0 50px 60px rgba(0,0,0,.8)) drop-shadow(0 0 40px color-mix(in srgb,var(--acc) 50%,transparent));animation:float 7s ease-in-out infinite}
-.art.solo .collage{-webkit-mask:none;mask:none}
-@keyframes float{50%{transform:translate(-50%,-53%) rotate(-2deg)}}
 .fade{position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,var(--bg) 6%,rgba(6,6,8,.8) 38%,transparent 68%),linear-gradient(0deg,var(--bg) 1%,transparent 38%),radial-gradient(120% 90% at 50% 40%,transparent 55%,rgba(0,0,0,.6))}
 
 nav{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:28px;padding:16px max(5vw,16px);transition:background .4s,border-color .4s;border-bottom:1px solid transparent}
@@ -87,8 +81,6 @@ nav ul a:hover{color:var(--ivory)}
  .art{width:100%;height:min(54vh,460px)}
  .info{max-width:none}
  .art .poster{-webkit-mask:linear-gradient(180deg,#000 40%,transparent 96%);mask:linear-gradient(180deg,#000 40%,transparent 96%)}
- .collage .hero-book{width:min(46%,220px);top:42%}
- @keyframes float{50%{transform:translate(-50%,-54%) rotate(-2deg)}}
  .fade{background:linear-gradient(0deg,var(--bg) 34%,transparent 66%)}
  .hero{padding-top:calc(min(54vh,460px) - 170px);align-items:flex-end;padding-bottom:64px}
  .btn{flex:1 1 auto}
@@ -114,9 +106,6 @@ nav ul a:hover{color:var(--ivory)}
  .hcard::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(6,6,8,.97) 6%,rgba(6,6,8,.6) 38%,transparent 66%)}
  .hcard .art{width:100%;height:100%;inset:0;z-index:-2}
  .hcard .art .poster{-webkit-mask:none;mask:none;object-position:center 12%}
- .hcard .collage{-webkit-mask:none;mask:none}
- .collage .hero-book{width:52%;top:36%}
- @keyframes float{50%{transform:translate(-50%,-54%) rotate(-2deg)}}
  .info{max-width:none;width:100%;padding:22px 18px 18px;text-align:center;display:flex;flex-direction:column;align-items:center}
  .pill{margin-bottom:12px;font-size:12px;padding:5px 12px}
  .hero h1{font-size:clamp(36px,10.5vw,48px);margin-bottom:8px}
@@ -187,7 +176,6 @@ nav ul a:hover{color:var(--ivory)}
 .mban{position:relative;height:clamp(300px,52vw,470px);overflow:hidden;isolation:isolate}
 .mban .art{width:100%;height:100%;position:absolute}
 .mban .art .poster{-webkit-mask:none;mask:none;object-position:center 18%}
-.mban .collage{-webkit-mask:none;mask:none}
 .mban::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#111014 4%,rgba(17,16,20,.6) 40%,transparent 75%),linear-gradient(90deg,rgba(17,16,20,.85),transparent 60%)}
 .mhead{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:0 clamp(20px,4vw,44px) 26px}
 .mhead h2{font:700 clamp(40px,6vw,68px)/.95 "Cormorant Garamond",Georgia,serif;margin:0 0 6px}
@@ -294,7 +282,7 @@ footer .cz{display:block;color:var(--ivory);font-size:15px;letter-spacing:.08em;
 
   <nav id="nav">
     <span class="logo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 21h12v-2H6zm1.5-3h9l-1.2-7.5H17V8h-1.8l1-3.2-2.2.9L12 3l-2 2.7-2.2-.9 1 3.2H7v2.5h1.7z"/></svg>A Mente do Estrategista</span>
-    <ul><li><a href="#top">Início</a></li><li><a href="#colecao">Coleção</a></li><li><a href="#" id="navDiario">Diário</a></li></ul>
+    <ul><li><a href="#top">Início</a></li><li><a href="#colecao">Coleção</a></li><li><a href="#plano">Plano</a></li></ul>
     <span class="me" aria-hidden="true">E</span>
   </nav>
 
@@ -305,7 +293,7 @@ footer .cz{display:block;color:var(--ivory);font-size:15px;letter-spacing:.08em;
 
 <section class="shelf" id="colecao">
   <div class="sh">
-    <div><h2>Sua jornada estratégica</h2><p>Comece pelo Diário e avance um mestre por semana. Toque numa capa para ver os detalhes.</p></div>
+    <div><h2>Sua jornada estratégica</h2><p>Comece por Sun Tzu e avance um mestre por semana. Toque numa capa para ver os detalhes.</p></div>
     <div class="arr"><button id="pv" aria-label="Anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg></button><button id="nx" aria-label="Próximo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 5l7 7-7 7"/></svg></button></div>
   </div>
   <div class="track" id="track" tabindex="0" aria-label="Coleção"></div>
@@ -313,7 +301,7 @@ footer .cz{display:block;color:var(--ivory);font-size:15px;letter-spacing:.08em;
 </section>
 
 <section class="plan" id="plano">
-  <div class="sh"><div><h2>Seu plano em 6 semanas</h2><p>O Diário guia você: uma lei por semana, um desafio por dia.</p></div></div>
+  <div class="sh"><div><h2>Seu plano em 6 semanas</h2><p>Um livro por semana, cada um com o seu desafio de sete dias.</p></div></div>
   <div class="weeks" id="weeks"></div>
 </section>
 
@@ -341,15 +329,7 @@ footer .cz{display:block;color:var(--ivory);font-size:15px;letter-spacing:.08em;
    A ordem da lista é a ordem da fileira. pdf: caminho na pasta pdfs/ ou um link externo.
    destaque: true no item que aparece no topo para quem ainda não abriu nenhum. */
 const B=[
- {k:"07-diario",diario:true,destaque:true,n:"Diário do Estrategista",tipo:"Caderno",c:"#c8323a",pg:59,
-  lei:"42 dias para colocar as 6 leis em prática",
-  d:"Uma lei por semana, um desafio por dia. Comece por aqui e acompanhe cada livro da coleção no seu ritmo.",
-  dd:["Escreva à mão sempre que puder: anotar obriga a pensar com clareza e cria um registro do que funcionou. Se pular um dia, retome no seguinte sem compensar às pressas.","No fim de cada semana, faça a revisão: onde você aplicou a lei, o que mudou e qual ajuste leva para a semana seguinte. Trabalho, dinheiro, família e conversas difíceis são o terreno de treino."],
-  q:"Estratégia não é o que você sabe. É o que você faz, um dia de cada vez.",
-  stats:[["42","dias"],["6","leis"],["1","desafio por dia"]],
-  inc:["Revisão semanal","Registro diário","Encerramento"],
-  l:[["Semana 1 · Sun Tzu","A lei de vencer sem lutar","01-sun-tzu"],["Semana 2 · Maquiavel","A lei de ver as coisas como elas são","02-maquiavel"],["Semana 3 · Clausewitz","A lei da fricção","03-clausewitz"],["Semana 4 · Gracián","A lei da prudência","04-gracian"],["Semana 5 · Napoleão","A lei da rapidez","05-napoleao"],["Semana 6 · César","A lei da iniciativa","06-julio-cesar"]]},
- {k:"01-sun-tzu",n:"Sun Tzu",tipo:"Livro 01",sem:"Semana 1",era:"Século VI a.C.",c:"#e0303a",pg:41,
+ {k:"01-sun-tzu",destaque:true,n:"Sun Tzu",tipo:"Livro 01",sem:"Semana 1",era:"Século VI a.C.",c:"#e0303a",pg:41,
   lei:"A lei de vencer sem lutar",
   d:"Vencer sem lutar pede lucidez: conhecer a si mesmo e ao outro, escolher o terreno e o momento, e evitar confrontos inúteis.",
   dd:["Sun Tzu é o nome pelo qual ficou conhecido Sun Wu, o estrategista a quem a tradição atribui A arte da guerra. Pouco se sabe sobre sua vida; o que importa é o que ele ensina.","Numa reunião, numa negociação ou numa conversa difícil em casa, a força raramente resolve. As chances de acordo crescem quando você percebe onde a resistência é maior e começa pelo que está ao seu alcance."],
@@ -387,8 +367,8 @@ const B=[
   l:["Mova-se antes que o perigo vire fato","Transforme o tempo em arma: adiar, fortificar, decidir","Escolha o terreno e o ritmo da batalha","Comande o moral: vença o pânico contando a história","Surpreenda adaptando a ferramenta ao problema","Use a clemência para fechar a vitória","Chegue primeiro ao ponto onde tudo se rompe"]}
 ];
 /* ============ fim da área de edição ============ */
-B.forEach(b=>{b.pdf=b.pdf||`pdfs/${b.k}.pdf`;b.img=`capas/${b.k}.webp`;b.poster=b.diario?null:`capas/${b.k}-poster.webp`;
- if(!b.diario){b.stats=b.stats||[["7","lições"],["7","dias de desafio"],[String(b.pg),"páginas"]];b.inc=b.inc||["Desafio de sete dias","Frases comentadas","Para recordar","Conclusão"]}});
+B.forEach(b=>{b.pdf=b.pdf||`pdfs/${b.k}.pdf`;b.img=`capas/${b.k}.webp`;b.poster=`capas/${b.k}-poster.webp`;
+ b.stats=b.stats||[["7","lições"],["7","dias de desafio"],[String(b.pg),"páginas"]];b.inc=b.inc||["Desafio de sete dias","Frases comentadas","Para recordar","Conclusão"]});
 const posters=B.filter(b=>b.poster).map(b=>b.poster);
 
 const $=id=>document.getElementById(id);
@@ -402,21 +382,20 @@ posters.forEach(s=>{const i=new Image();i.src=s});
 const ic={play:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l12-7.5z"/></svg>',
  info:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v6M12 7.5v.2"/></svg>',
  x:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>'};
-const artHTML=b=>b.poster?`<img class="poster" src="${b.poster}" alt="">`
- :`<div class="collage"><div>${posters.map(s=>`<img src="${s}" alt="">`).join("")}</div><img class="hero-book" src="${b.img}" alt=""></div>`;
-const readLabel=b=>{const[l,m]=b.k===last?["Continuar leitura","Continuar"]:b.diario?["Começar o Diário","Começar"]:["Ler agora","Ler agora"];return `<span class="dl">${l}</span><span class="dm">${m}</span>`};
+const artHTML=b=>`<img class="poster" src="${b.poster}" alt="">`;
+const readLabel=b=>{const[l,m]=b.k===last?["Continuar leitura","Continuar"]:["Ler agora","Ler agora"];return `<span class="dl">${l}</span><span class="dm">${m}</span>`};
 const orn=t=>`<p class="orn"><i></i>${esc(t)}<i></i></p>`;
-const brand=b=>b.diario?"A Mente do Estrategista · Caderno":"A Mente do Estrategista · "+b.tipo;
+const brand=b=>"A Mente do Estrategista · "+b.tipo;
 
 /* destaque */
 const hero=()=>{const b=B[cur];
  document.documentElement.style.setProperty("--acc",b.c);
  const art=$("art"),amb=$("amb");art.classList.add("out");amb.style.opacity=0;
- setTimeout(()=>{art.innerHTML=artHTML(b);art.classList.toggle("solo",!b.poster);amb.style.backgroundImage=`url("${b.poster||b.img}")`;
+ setTimeout(()=>{art.innerHTML=artHTML(b);amb.style.backgroundImage=`url("${b.poster}")`;
   requestAnimationFrame(()=>{art.classList.remove("out");amb.style.opacity=1})},380);
  const pill=cont&&B[cur].k===last?"Continue de onde parou":b.destaque?"Comece por aqui":"Em destaque";
  const info=$("info");
- info.innerHTML=`<div class="pill"><b></b>${esc(pill)} · ${esc(b.diario?"Caderno":b.tipo)}</div>
+ info.innerHTML=`<div class="pill"><b></b>${esc(pill)} · ${esc(b.tipo)}</div>
   <h1>${esc(b.n)}</h1><p class="lei">${esc(b.lei)}</p><p class="desc">${esc(b.d)}</p>
   <div class="stats">${b.stats.map(s=>`<div><b>${esc(s[0])}</b><span>${esc(s[1])}</span></div>`).join("")}</div>
   <div class="btns"><a class="btn pri" data-read="${cur}" href="${esc(b.pdf)}" target="_blank" rel="noopener">${ic.play}${readLabel(b)}</a>
@@ -432,28 +411,26 @@ track.innerHTML=B.map((b,i)=>`<button class="card" data-open="${i}" style="--i:$
  <span class="box">${b.k===last?'<span class="tag">Continuar</span>':b.destaque?'<span class="tag">Comece aqui</span>':""}
  <img src="${b.img}" alt="" loading="${i<4?"eager":"lazy"}" draggable="false">
  <span class="more">${ic.info.replace('<svg','<svg width="15" height="15"')}Ver detalhes</span></span></span>
- <span class="cap"><small>${esc(b.diario?"Caderno · 42 dias":b.sem)}</small><b>${esc(b.n)}</b>${esc(b.diario?"Um desafio por dia":b.lei)}</span></button>`).join("");
+ <span class="cap"><small>${esc(b.sem)}</small><b>${esc(b.n)}</b>${esc(b.lei)}</span></button>`).join("");
 hero();
 
 /* janela de detalhes */
 const ov=$("ov"),modal=$("modal");let back=null;
 const open=i=>{const b=B[i];back=document.activeElement;
  document.documentElement.style.setProperty("--acc",b.c);
- const eps=b.diario
-  ?b.l.map((e,k)=>`<li class="th"><span class="n">${k+1}</span><img src="capas/${e[2]}-poster.webp" alt="" loading="lazy"><div><b>${esc(e[0])}</b><small>${esc(e[1])} · 7 desafios</small></div></li>`).join("")
-  :b.l.map((t,k)=>`<li><span class="n">${k+1}</span><div><b>${esc(t)}</b><small>A história · O que isso significa · Como aplicar hoje</small></div></li>`).join("");
+ const eps=b.l.map((t,k)=>`<li><span class="n">${k+1}</span><div><b>${esc(t)}</b><small>A história · O que isso significa · Como aplicar hoje</small></div></li>`).join("");
  modal.innerHTML=`<span class="grab" aria-hidden="true"></span><button class="x" id="mx" aria-label="Fechar">${ic.x}</button>
- <div class="mban"><div class="art${b.poster?"":" solo"}">${artHTML(b)}</div>
+ <div class="mban"><div class="art">${artHTML(b)}</div>
   <div class="mhead">${orn(brand(b))}<h2 id="mT">${esc(b.n)}</h2><p class="lei">${esc(b.lei)}</p>
   <div class="btns"><a class="btn pri" data-read="${i}" href="${esc(b.pdf)}" target="_blank" rel="noopener">${ic.play}${readLabel(b)}</a></div></div></div>
  <div class="mbody"><div class="mgrid"><div>
-  <div class="meta"><span class="hl">${esc(b.diario?"Comece por aqui":b.sem+" da jornada")}</span><span>${esc(b.diario?"6 semanas":b.era)}</span><span>${b.pg} páginas</span><span>PDF</span></div>
+  <div class="meta"><span class="hl">${esc(b.sem+" da jornada")}</span><span>${esc(b.era)}</span><span>${b.pg} páginas</span><span>PDF</span></div>
   <p>${esc(b.d)}</p>${b.dd.map(p=>`<p>${esc(p)}</p>`).join("")}
   <blockquote class="quote">${esc(b.q)}${b.qa?`<small>${esc(b.qa)}</small>`:""}</blockquote></div>
-  <aside><dl><dt>${b.diario?"Formato":"Mestre"}</dt><dd>${esc(b.diario?"Caderno de exercícios para imprimir ou usar no tablet":b.n+" · "+b.era)}</dd>
-  <dt>${b.diario?"Ritmo":"A lei"}</dt><dd>${esc(b.diario?"Uma lei por semana, um desafio por dia":b.lei)}</dd>
+  <aside><dl><dt>Mestre</dt><dd>${esc(b.n+" · "+b.era)}</dd>
+  <dt>A lei</dt><dd>${esc(b.lei)}</dd>
   <dt>Também inclui</dt><dd class="chips">${b.inc.map(c=>`<span>${esc(c)}</span>`).join("")}</dd></dl></aside></div>
-  <h3>${b.diario?"As seis semanas":"As sete lições"}<span>${b.diario?"6 leis · 42 desafios":"3 páginas cada"}</span></h3><ol class="eps">${eps}</ol></div>
+  <h3>As sete lições<span>3 páginas cada</span></h3><ol class="eps">${eps}</ol></div>
  <div class="mcta"><a class="btn pri" data-read="${i}" href="${esc(b.pdf)}" target="_blank" rel="noopener">${ic.play}${readLabel(b)}</a></div>`;
  ov.classList.add("on");ov.scrollTop=0;modal.scrollTop=0;modal.style.transform="";document.body.style.overflow="hidden";$("mx").focus();$("mx").onclick=close};
 const close=()=>{ov.classList.remove("on");document.body.style.overflow="";document.documentElement.style.setProperty("--acc",B[cur].c);back&&back.focus()};
@@ -467,9 +444,8 @@ modal.addEventListener("touchmove",e=>{if(ty===null)return;dy=e.touches[0].clien
 modal.addEventListener("touchend",()=>{if(ty===null)return;modal.classList.remove("drag");if(dy>110&&innerWidth<=700){close()}modal.style.transform="";ty=null});
 
 /* plano de 6 semanas */
-const D=B.find(b=>b.diario);
-$("weeks").innerHTML=D.l.map((w,k)=>{const i=B.findIndex(b=>b.k===w[2]);const b=B[i];
- return `<button class="wk" data-open="${i}" style="--c:${b.c}"><img src="${b.poster}" alt="" loading="lazy"><span><small>Semana ${k+1}</small><b>${esc(b.n)}</b><em>${esc(b.lei)}</em></span></button>`}).join("");
+$("weeks").innerHTML=B.map((b,i)=>{
+ return `<button class="wk" data-open="${i}" style="--c:${b.c}"><img src="${b.poster}" alt="" loading="lazy"><span><small>${esc(b.sem)}</small><b>${esc(b.n)}</b><em>${esc(b.lei)}</em></span></button>`}).join("");
 
 /* barra inferior */
 const tabs=[...document.querySelectorAll(".tabbar button")];
@@ -505,7 +481,6 @@ document.addEventListener("click",e=>{
   try{localStorage.setItem(KEY,b.k)}catch(err){}return}
  const o=e.target.closest("[data-open]");if(o&&moved<=5)open(+o.dataset.open);
 });
-$("navDiario").onclick=e=>{e.preventDefault();open(B.findIndex(b=>b.diario))};
 
 /* nav com vidro */
 const nav=$("nav");const onS=()=>nav.classList.toggle("solid",scrollY>30);addEventListener("scroll",onS,{passive:true});onS();

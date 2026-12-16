@@ -1,7 +1,7 @@
 {
   "name": "A Mente do Estrategista",
   "short_name": "Estrategista",
-  "description": "Sua área de membros: o Diário do Estrategista e os seis livros da coleção.",
+  "description": "Sua área de membros: os seis livros da coleção.",
   "lang": "pt-BR",
   "start_url": "./",
   "scope": "./",
